@@ -1,0 +1,53 @@
+{
+	"name": "create-nth",
+	"version": "0.0.1",
+	"description": "Zero-config CLI to scaffold a modern Vite + React (TS/JS) project with Tailwind CSS v4, Bootstrap 5, or none, and auto-cleaned boilerplate.",
+	"author": "Hung Nguyen <nthung2112@gmail.com>",
+	"main": "index.js",
+	"type": "module",
+	"scripts": {
+		"dev": "tsdown --watch",
+		"build": "tsdown",
+		"typecheck": "tsc",
+		"prepublishOnly": "npm run build"
+	},
+	"bin": {
+		"create-nth": "index.js"
+	},
+	"files": [
+		"index.js",
+		"dist",
+		"README.md"
+	],
+	"keywords": [
+		"vite",
+		"react",
+		"typescript",
+		"javascript",
+		"tailwindcss",
+		"cli",
+		"starter",
+		"scaffold",
+		"frontend",
+		"boilerplate"
+	],
+	"license": "MIT",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/nthung2112/create-nth.git"
+	},
+	"homepage": "https://nth.vercel.app",
+	"bugs": {
+		"url": "https://github.com/nthung2112/create-nth/issues"
+	},
+	"dependencies": {
+		"@clack/prompts": "^0.11.0",
+		"chalk": "^5.6.2",
+		"execa": "^9.6.1",
+		"tsdown": "^0.16.8"
+	},
+	"devDependencies": {
+		"@types/node": "^24.10.1",
+		"typescript": "^5.9.3"
+	}
+}
